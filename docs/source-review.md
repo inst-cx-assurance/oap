@@ -1,4 +1,6 @@
-# Controlled-source review record
+# Baseline controlled-source review record
+
+The [supplied-source register](supplied-source-register.md) records the separately identified November 2026 source set. The baseline identities below are retained for provenance.
 
 Reviewed in full before normative schema creation. Controlled PDFs remain outside this repository and archive. No substantial source text is reproduced.
 
